@@ -1,0 +1,15 @@
+simples64: 19019 clipes, 194625 parametros
+simples64 leitura 5000 62 it/s {'minimax': 4.63, 'texto_novo': 3.36, 'palavras_novas': 30.3}
+simples64 leitura 10000 62 it/s {'minimax': 3.92, 'texto_novo': 2.61, 'palavras_novas': 30.1}
+simples64 leitura 15000 61 it/s {'minimax': 2.55, 'texto_novo': 1.63, 'palavras_novas': 28.1}
+simples64 leitura 20000 61 it/s {'minimax': 2.46, 'texto_novo': 1.37, 'palavras_novas': 27.85}
+200 13.9 it/s pico 1699 MB, reservado 3500 MB
+600 13.6 it/s pico 1705 MB, reservado 3500 MB
+simples64 passo 2000 feat 0.1942 dur 0.0673 total 0.2010 13 it/s {'minimax': 3.02, 'texto_novo': 2.38, 'palavras_novas': 29.3}
+simples64 passo 4000 feat 0.1846 dur 0.0620 total 0.1908 13 it/s {'minimax': 3.21, 'texto_novo': 1.9, 'palavras_novas': 29.6}
+simples64 passo 6000 feat 0.1803 dur 0.0606 total 0.1864 13 it/s {'minimax': 3.35, 'texto_novo': 2.21, 'palavras_novas': 29.3}
+simples64 passo 8000 feat 0.1779 dur 0.0595 total 0.1838 14 it/s {'minimax': 3.02, 'texto_novo': 2.01, 'palavras_novas': 30.1}
+simples64 passo 10000 feat 0.1757 dur 0.0591 total 0.1817 14 it/s {'minimax': 2.83, 'texto_novo': 1.83, 'palavras_novas': 29.35}
+simples64 passo 12000 feat 0.1820 dur 0.0632 total 0.1883 14 it/s {'minimax': 4.06, 'texto_novo': 2.73, 'palavras_novas': 31.8}
+simples64 passo 14000 feat 0.1822 dur 0.0637 total 0.1886 15 it/s {'minimax': 4.15, 'texto_novo': 2.68, 'palavras_novas': 31.75}
+FIM simples64 194625 melhor 0.1883

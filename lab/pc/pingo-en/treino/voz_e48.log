@@ -1,0 +1,11 @@
+e48: 16018 clipes, 119873 parametros
+200 11.1 it/s pico 1984 MB, reservado 2368 MB
+600 11.2 it/s pico 1985 MB, reservado 2370 MB
+e48 passo 2000 feat 0.1981 dur 0.0914 total 0.2073 11 it/s 
+e48 passo 4000 feat 0.1874 dur 0.0849 total 0.1959 11 it/s 
+e48 passo 6000 feat 0.1829 dur 0.0844 total 0.1913 11 it/s 
+e48 passo 8000 feat 0.1803 dur 0.0843 total 0.1888 12 it/s 
+e48 passo 10000 feat 0.1786 dur 0.0818 total 0.1868 13 it/s 
+e48 passo 12000 feat 0.1850 dur 0.0854 total 0.1935 14 it/s 
+e48 passo 14000 feat 0.1850 dur 0.0831 total 0.1933 15 it/s 
+FIM e48 119873 melhor 0.1933

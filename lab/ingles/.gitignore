@@ -1,0 +1,8 @@
+dados/
+texto/alinhado.pkl
+texto/tabelas.pkl
+texto/confere.tsv
+pacote/
+aval/
+__pycache__/
+*.npz

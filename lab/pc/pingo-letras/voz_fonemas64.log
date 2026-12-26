@@ -1,0 +1,11 @@
+fonemas64: 19019 clipes, 270081 parametros
+200 18.4 it/s pico 1615 MB, reservado 1966 MB
+600 17.0 it/s pico 1741 MB, reservado 2656 MB
+fonemas64 passo 2000 feat 0.1702 dur 0.0577 total 0.1760 17 it/s 
+fonemas64 passo 4000 feat 0.1645 dur 0.0580 total 0.1703 17 it/s 
+fonemas64 passo 6000 feat 0.1626 dur 0.0538 total 0.1679 17 it/s 
+fonemas64 passo 8000 feat 0.1612 dur 0.0538 total 0.1666 16 it/s 
+fonemas64 passo 10000 feat 0.1609 dur 0.0540 total 0.1663 16 it/s 
+fonemas64 passo 12000 feat 0.1653 dur 0.0557 total 0.1709 15 it/s 
+fonemas64 passo 14000 feat 0.1660 dur 0.0557 total 0.1716 14 it/s 
+FIM fonemas64 270081 melhor 0.1709

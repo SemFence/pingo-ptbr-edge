@@ -1,0 +1,34 @@
+/* pingo acoustic model in plain C: per-row quantized weights (flash/const, 4 or 8 bits), float activations. No malloc.
+ * Letters (ids of pingo_letra, voice) -> durations -> 20-float features per 10 ms frame, one frame at a time (streaming). */
+#pragma once
+#include "ac_weights.h"
+
+#ifndef AC_MAXTOK
+#define AC_MAXTOK 96            /* letters read at a time; RAM grows with it (about 0.95 KiB each at width 48) */
+#endif
+#ifndef AC_PHONE_LIMIT
+#define AC_PHONE_LIMIT 26       /* max frames per letter */
+#define AC_FIRST_PHONE_LIMIT 17 /* and for the first letter of the sentence */
+#endif
+#define AC_W AC_CFG_WIDTH
+#define AC_HD (AC_CFG_WIDTH / AC_CFG_HEADS)
+#define AC_KVW (AC_CFG_KV_HEADS * AC_HD)
+#define AC_WIN AC_CFG_WINDOW
+
+#define AC_M (AC_W > AC_CFG_DUR_WIDTH ? AC_W : AC_CFG_DUR_WIDTH)
+typedef struct { float (*x)[AC_M], (*t)[AC_M], (*r)[AC_M]; int cap; } ac_enc_ws;   /* encoder workspace: one block of ac_enc_ws_bytes(L) bytes */
+static inline unsigned long ac_enc_ws_bytes(int L) { return sizeof(float) * (unsigned long)L * 3 * AC_M; }
+static inline void ac_enc_ws_bind(ac_enc_ws *ws, void *mem, int L) { float (*p)[AC_M] = (float (*)[AC_M])mem; ws->x = p; ws->t = p + L; ws->r = p + 2L * L; ws->cap = L; }
+
+typedef struct {                          /* streaming decoder state: sliding attention window */
+    float k[AC_CFG_DECODER_LAYERS][AC_WIN][AC_KVW], v[AC_CFG_DECODER_LAYERS][AC_WIN][AC_KVW];
+    long macs;
+} ac_dec_state;
+
+/* enc: output (L x AC_W), after text_norm; logdur: log1p(duration) per token. Returns 0 on success. */
+int ac_encode(ac_enc_ws *ws, const uint8_t *tok, int voice, int L, float *enc, float *logdur, long *macs);
+/* durations in frames; silent letters get 0. Returns the total number of frames. */
+int ac_durations(const float *logdur, const uint8_t *tok, int L, float speed, int *dur);
+void ac_dec_init(ac_dec_state *st);
+/* one frame: enc_row = enc[token of this frame], phase = 4 floats, pos = frame index in the sentence. out = 20 de-normalized features. */
+void ac_dec_frame(ac_dec_state *st, const float *enc_row, const float *phase, int pos, float *out);

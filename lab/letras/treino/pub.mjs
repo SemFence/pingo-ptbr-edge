@@ -1,0 +1,3 @@
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs"; import { homedir } from "node:os"; const R = homedir() + "/Projects/fun/pingo-ptbr/release/edge/web/public/";
+const { loadDizione } = await import(R + "assets/dizione/node.js"); const { PingoEdge, wavBytes } = await import(R + "pingo.js"); const p = await PingoEdge.create({ wasm: readFileSync(R + "assets/pingo_edge.wasm"), dizione: loadDizione(new URL("file://" + R + "assets/dizione/data/")) });
+for (const v of [0, 1]) { mkdirSync(`esc/pub/${v}`, { recursive: true }); readFileSync("esc/frases.txt", "utf8").trim().split("\n").forEach((t, i) => writeFileSync(`esc/pub/${v}/${String(i).padStart(3, "0")}.wav`, wavBytes(p.speak(t, { voice: v }).audio))); }

@@ -1,0 +1,16 @@
+11237 parâmetros | 6341 clipes | 7.62 h | gan 0 | previstas 0.0
+{"passo": 50, "rec": 5.1444, "val_real": 5.1448, "val_prev": 5.0961, "its": 5.5, "min": 0.2}
+{"passo": 200, "rec": 2.8611, "val_real": 3.1986, "val_prev": 3.365, "its": 6.7, "min": 0.5}
+{"passo": 1000, "rec": 1.5317, "val_real": 1.4257, "val_prev": 1.9889, "its": 7.3, "min": 2.3}
+{"passo": 2000, "rec": 1.1406, "val_real": 1.1827, "val_prev": 1.877, "its": 7.4, "min": 4.5}
+{"passo": 3000, "rec": 1.122, "val_real": 1.1176, "val_prev": 1.8535, "its": 7.4, "min": 6.7}
+{"passo": 4000, "rec": 1.1097, "val_real": 1.0964, "val_prev": 1.8485, "its": 7.5, "min": 8.9}
+{"passo": 5000, "rec": 1.1009, "val_real": 1.0867, "val_prev": 1.8475, "its": 7.5, "min": 11.1}
+{"passo": 6000, "rec": 1.0956, "val_real": 1.0809, "val_prev": 1.8468, "its": 7.5, "min": 13.3}
+{"passo": 7000, "rec": 1.0914, "val_real": 1.0768, "val_prev": 1.8464, "its": 7.5, "min": 15.5}
+{"passo": 8000, "rec": 1.0865, "val_real": 1.0737, "val_prev": 1.8463, "its": 7.5, "min": 17.7}
+{"passo": 9000, "rec": 1.0839, "val_real": 1.0714, "val_prev": 1.8463, "its": 7.5, "min": 19.9}
+{"passo": 10000, "rec": 1.0824, "val_real": 1.0697, "val_prev": 1.8463, "its": 7.5, "min": 22.1}
+{"passo": 11000, "rec": 1.0801, "val_real": 1.0686, "val_prev": 1.8463, "its": 7.5, "min": 24.4}
+{"passo": 12000, "rec": 1.0797, "val_real": 1.0678, "val_prev": 1.8461, "its": 7.5, "min": 26.6}
+FIM w24a 12000

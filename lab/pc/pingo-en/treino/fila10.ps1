@@ -1,0 +1,3 @@
+$env:PYTHONUTF8="1"; $env:PARTE="1"; cd C:\Users\voce\jobs\pingo-en\treino; $py="C:\Users\voce\AI\envs\cuda\Scripts\python.exe"
+function Nota($t){ "$(Get-Date -Format 'dd HH:mm') $t" | Out-File -Append -Encoding ascii fila10.log }
+Nota "j40M comecou"; $p=Start-Process $py -ArgumentList "-u treina3.py --out j40M --cfg cfg_h40.json --leitor j40L/leitor.pt --junto j40L/last.pt --steps 60000 --lr 5e-4 --lr_leitor 2.5e-4 --wf 2 --mem 0.9" -NoNewWindow -PassThru -RedirectStandardOutput "j40M.log" -RedirectStandardError "j40M.err"; $null=$p.Handle; $p | Wait-Process; Nota "j40M saiu $($p.ExitCode)"; Nota "fim"

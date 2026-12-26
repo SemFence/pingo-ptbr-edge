@@ -1,0 +1,11 @@
+s32x5 passo 2000 perda 0.1292 21s {'minimax': 10.81, 'texto_novo': 7.9, 'palavras_novas': 36.59}
+s32x5 passo 4000 perda 0.0559 42s {'minimax': 7.29, 'texto_novo': 5.84, 'palavras_novas': 33.78}
+s32x5 passo 6000 perda 0.0321 63s {'minimax': 7.49, 'texto_novo': 5.54, 'palavras_novas': 32.63}
+s32x5 passo 8000 perda 0.0637 83s {'minimax': 6.44, 'texto_novo': 4.79, 'palavras_novas': 33.18}
+s32x5 passo 10000 perda 0.0615 104s {'minimax': 5.68, 'texto_novo': 4.35, 'palavras_novas': 31.68}
+s32x5 passo 12000 perda 0.0363 124s {'minimax': 5.33, 'texto_novo': 3.72, 'palavras_novas': 31.63}
+s32x5 passo 14000 perda 0.0261 145s {'minimax': 4.93, 'texto_novo': 3.46, 'palavras_novas': 32.08}
+s32x5 passo 16000 perda 0.0591 165s {'minimax': 4.73, 'texto_novo': 3.25, 'palavras_novas': 31.33}
+s32x5 passo 18000 perda 0.0240 186s {'minimax': 4.63, 'texto_novo': 3.21, 'palavras_novas': 31.93}
+s32x5 passo 20000 perda 0.0221 207s {'minimax': 4.83, 'texto_novo': 3.13, 'palavras_novas': 31.78}
+FIM s32x5 23808 {'minimax': {'palavras': 1988, 'erro': 4.83, 'erro_sem_tonica': 4.83, 'so_regras': 30.84}, 'texto_novo': {'palavras': 17437, 'erro': 3.13, 'erro_sem_tonica': 2.99, 'so_regras': 26.15}, 'palavras_novas': {'palavras': 1995, 'erro': 31.78, 'erro_sem_tonica': 30.43, 'so_regras': 38.95}} 4 bits: {'minimax': 13.28, 'texto_novo': 10.54, 'palavras_novas': 42.66}

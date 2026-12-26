@@ -1,0 +1,24 @@
+e64: 16018 clipes, 199809 parametros
+200 15.7 it/s pico 2190 MB, reservado 2488 MB
+600 19.4 it/s pico 2190 MB, reservado 2660 MB
+e64 passo 2000 feat 0.1894 dur 0.0897 total 0.1984 22 it/s 
+e64 passo 4000 feat 0.1799 dur 0.0833 total 0.1882 18 it/s 
+e64 passo 6000 feat 0.1774 dur 0.0817 total 0.1856 16 it/s 
+e64 passo 8000 feat 0.1742 dur 0.0839 total 0.1826 15 it/s 
+e64 passo 10000 feat 0.1731 dur 0.0810 total 0.1812 15 it/s 
+e64 passo 12000 feat 0.1733 dur 0.0826 total 0.1816 15 it/s 
+e64 passo 14000 feat 0.1718 dur 0.0807 total 0.1799 15 it/s 
+e64 passo 16000 feat 0.1725 dur 0.0828 total 0.1807 16 it/s 
+e64 passo 18000 feat 0.1721 dur 0.0827 total 0.1803 17 it/s 
+e64 passo 20000 feat 0.1719 dur 0.0852 total 0.1805 17 it/s 
+e64 passo 22000 feat 0.1734 dur 0.0837 total 0.1818 16 it/s 
+e64 passo 24000 feat 0.1735 dur 0.0860 total 0.1821 16 it/s 
+e64 passo 26000 feat 0.1743 dur 0.0856 total 0.1828 16 it/s 
+e64 passo 28000 feat 0.1748 dur 0.0873 total 0.1835 17 it/s 
+e64 passo 30000 feat 0.1749 dur 0.0881 total 0.1838 17 it/s 
+e64 passo 32000 feat 0.2023 dur 0.0964 total 0.2119 17 it/s 
+e64 passo 34000 feat 0.1796 dur 0.0866 total 0.1883 17 it/s 
+e64 passo 36000 feat 0.1796 dur 0.0894 total 0.1885 17 it/s 
+e64 passo 38000 feat 0.1790 dur 0.0871 total 0.1878 17 it/s 
+e64 passo 40000 feat 0.1804 dur 0.0870 total 0.1891 17 it/s 
+FIM e64 199809 melhor 0.1878

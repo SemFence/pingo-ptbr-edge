@@ -1,0 +1,1 @@
+param($f); $d="C:\Users\voce\jobs\pingo-en\treino"; $r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = "powershell.exe -NoProfile -ExecutionPolicy Bypass -File $d\$f"; CurrentDirectory = $d }; "pid $($r.ProcessId) codigo $($r.ReturnValue)"

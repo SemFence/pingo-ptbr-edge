@@ -1,0 +1,24 @@
+36101 parâmetros | 19024 clipes | 22.97 h | gan 0 | previstas 0.0
+{"passo": 50, "rec": 4.9862, "val_real": 5.014, "val_prev": 4.9429, "its": 10.1, "min": 0.1}
+{"passo": 200, "rec": 2.5574, "val_real": 2.778, "val_prev": 2.7993, "its": 14.4, "min": 0.2}
+{"passo": 1000, "rec": 1.4513, "val_real": 1.3287, "val_prev": 1.3546, "its": 16.7, "min": 1.0}
+{"passo": 2000, "rec": 1.1219, "val_real": 1.1445, "val_prev": 1.1702, "its": 17.0, "min": 2.0}
+{"passo": 3000, "rec": 1.097, "val_real": 1.0943, "val_prev": 1.119, "its": 17.2, "min": 2.9}
+{"passo": 4000, "rec": 1.0858, "val_real": 1.0731, "val_prev": 1.097, "its": 17.2, "min": 3.9}
+{"passo": 5000, "rec": 1.077, "val_real": 1.0614, "val_prev": 1.085, "its": 17.3, "min": 4.8}
+{"passo": 6000, "rec": 1.0701, "val_real": 1.0538, "val_prev": 1.0775, "its": 17.3, "min": 5.8}
+{"passo": 7000, "rec": 1.0639, "val_real": 1.0485, "val_prev": 1.0722, "its": 17.3, "min": 6.8}
+{"passo": 8000, "rec": 1.0597, "val_real": 1.0443, "val_prev": 1.068, "its": 17.3, "min": 7.7}
+{"passo": 9000, "rec": 1.0566, "val_real": 1.0411, "val_prev": 1.0648, "its": 17.1, "min": 8.7}
+{"passo": 10000, "rec": 1.0522, "val_real": 1.0385, "val_prev": 1.0622, "its": 17.0, "min": 9.8}
+{"passo": 11000, "rec": 1.0495, "val_real": 1.0364, "val_prev": 1.06, "its": 16.8, "min": 10.9}
+{"passo": 12000, "rec": 1.0479, "val_real": 1.0346, "val_prev": 1.058, "its": 16.7, "min": 12.0}
+{"passo": 13000, "rec": 1.0455, "val_real": 1.0331, "val_prev": 1.0565, "its": 16.6, "min": 13.1}
+{"passo": 14000, "rec": 1.0428, "val_real": 1.0318, "val_prev": 1.0552, "its": 16.5, "min": 14.1}
+{"passo": 15000, "rec": 1.0419, "val_real": 1.0308, "val_prev": 1.0541, "its": 16.4, "min": 15.2}
+{"passo": 16000, "rec": 1.039, "val_real": 1.03, "val_prev": 1.0533, "its": 16.4, "min": 16.3}
+{"passo": 17000, "rec": 1.0397, "val_real": 1.0294, "val_prev": 1.0526, "its": 16.3, "min": 17.4}
+{"passo": 18000, "rec": 1.0382, "val_real": 1.029, "val_prev": 1.0521, "its": 16.3, "min": 18.4}
+{"passo": 19000, "rec": 1.0391, "val_real": 1.0287, "val_prev": 1.0518, "its": 16.2, "min": 19.5}
+{"passo": 20000, "rec": 1.037, "val_real": 1.0284, "val_prev": 1.0515, "its": 16.2, "min": 20.6}
+FIM v1 20000
