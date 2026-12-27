@@ -1,0 +1,16 @@
+menu "Pingo"
+    config PINGO_WEIGHTS_IN_RAM
+        bool "Keep the vocoder's weights in RAM (faster, uses more RAM)"
+        default n
+        help
+            Off: the weights are read straight from flash, which leaves more RAM free.
+            On: they are copied to RAM once, and speech is made faster.
+            The sound is the same. Measured on an ESP32 (TTGO T-Display):
+            off 1.74x real time, on 4.03x; the copy takes about 79 KB.
+    config PINGO_LETTERS_AT_A_TIME
+        int "Letters read at a time"
+        range 64 254
+        default 96
+        help
+            Longer sentences are spoken in pieces of this size. Each letter takes about 0.95 KB of RAM.
+endmenu

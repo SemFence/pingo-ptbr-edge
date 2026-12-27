@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pingo-ptbr"
+version = "2.0.1"
+description = "Brazilian Portuguese text-to-speech with 199 thousand parameters, in plain C, for computers and the ESP32"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "LICENSE-WEIGHTS.md", "THIRD_PARTY.md", "LICENSES/*"]
+
+[tool.setuptools]
+packages = ["pingo_ptbr"]

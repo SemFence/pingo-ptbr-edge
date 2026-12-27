@@ -1,0 +1,7 @@
+# the engine's code stays in RAM, away from the flash cache
+[mapping:voice_pt]
+archive: libpt.a
+entries:
+    pt_hn (noflash_text)
+    pt_acoustic (noflash_text)
+    pt_pingo (noflash_text)

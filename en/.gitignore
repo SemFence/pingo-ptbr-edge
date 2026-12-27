@@ -1,0 +1,9 @@
+__pycache__/
+*.o
+*.so
+c/say
+c/bench
+build/
+*.egg-info/
+train/data/
+train/runs/

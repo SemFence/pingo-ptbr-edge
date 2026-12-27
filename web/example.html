@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pingo edge</title>
+<select id="language"><option value="en">English</option><option value="pt">Português</option></select>
+<select id="voice"><option value="female">Female</option><option value="male">Male</option></select>
+<p><textarea id="text" rows="4" cols="50">Hello! I am Pingo, a very small voice.</textarea></p>
+<button id="go">Speak</button> <audio id="audio" controls></audio>
+<script type="module">
+  import { Pingo } from "./pingo.js";
+  const $ = (id) => document.getElementById(id), loaded = {};
+  $("go").onclick = async () => {
+    const tts = await (loaded[$("language").value] ??= Pingo.load($("language").value));
+    $("audio").src = URL.createObjectURL(tts.wav($("text").value, { voice: $("voice").value }));
+    $("audio").play();
+  };
+</script>
+</html>

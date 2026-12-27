@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pingo-en"
+version = "1.0.2"
+description = "English text-to-speech with 203 thousand parameters, in plain C, for computers and the ESP32"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0 AND CC-BY-4.0 AND Apache-2.0"
+license-files = ["LICENSE", "LICENSE-WEIGHTS.md", "THIRD_PARTY.md", "LICENSES/*"]
+
+[tool.setuptools]
+packages = ["pingo_en"]

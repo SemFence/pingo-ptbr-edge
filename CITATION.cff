@@ -1,19 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite pingo-ptbr (and PiVo) when using this release."
-title: "pingo-ptbr: a 0.87 MB two-voice Brazilian Portuguese text-to-speech model"
-version: 1.0.0
-date-released: 2026-11-21
+message: "Please cite Pingo edge when using this release."
+title: "Pingo edge: text-to-speech for the ESP32 in Brazilian Portuguese and English"
+version: 2.0.1
+date-released: 2026-12-27
 type: software
 authors:
   - name: "SemFence"
   - family-names: Toledo
     given-names: Gustavo
 license: CC-BY-NC-4.0
-url: "https://huggingface.co/semfence/pingo-ptbr"
-references:
-  - type: software
-    title: "PiVo-1.4M"
-    authors:
-      - family-names: Lehmann
-        given-names: Leon
-    url: "https://huggingface.co/empero-ai/PiVo-1.4M"
+url: "https://github.com/SemFence/pingo-ptbr-edge"

@@ -1,0 +1,7 @@
+# the engine's code stays in RAM, away from the flash cache
+[mapping:voice_en]
+archive: liben.a
+entries:
+    en_hn (noflash_text)
+    en_acoustic (noflash_text)
+    en_pingo (noflash_text)
