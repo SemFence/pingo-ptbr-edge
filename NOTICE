@@ -12,5 +12,6 @@ original FARGAN or of PiVo are used by this edition: the reduced vocoder was tra
 Its notices are in LICENSES/. The acoustic design follows PiVo-1.4M (Empero Research, Apache-2.0); its acoustic weights are
 trained from scratch by SemFence (see semfence/pingo-ptbr).
 
-The weights are licensed under CC BY 4.0 (credit required: SemFence, Gustavo Toledo). The code is licensed under Apache-2.0.
+The weights are licensed under CC BY-NC 4.0 (credit required: SemFence, Gustavo Toledo). The code is licensed under PolyForm Noncommercial
+1.0.0. Commercial use needs written permission from SemFence. See LICENSE.md.
 The FARGAN-derived code keeps its BSD-3-Clause license.

@@ -8,7 +8,7 @@ authors:
   - name: "SemFence"
   - family-names: Toledo
     given-names: Gustavo
-license: CC-BY-4.0
+license: CC-BY-NC-4.0
 url: "https://huggingface.co/semfence/pingo-ptbr"
 references:
   - type: software

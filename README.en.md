@@ -146,5 +146,5 @@ Float xxs weights: `weights/vocoder-xxs.pth` (and `vocoder-xxs-int8sim.pth`, wit
 
 ## License and credits
 
-Weights: CC BY 4.0 (credit: SemFence, Gustavo Toledo). Code: Apache-2.0; FARGAN-derived parts keep Xiph/Opus's BSD-3-Clause. See `NOTICE`, `THIRD_PARTY.md`, `LICENSES/`.
+Free for non-commercial use; **commercial use needs written permission from SemFence** ([semfence.com](https://semfence.com)). Weights: CC BY-NC 4.0 (credit: SemFence, Gustavo Toledo). Code: PolyForm Noncommercial 1.0.0; FARGAN-derived parts keep Xiph/Opus's BSD-3-Clause. See `LICENSE.md`, `NOTICE`, `THIRD_PARTY.md`, `LICENSES/`.
 Author: Gustavo Toledo · **SemFence** · https://semfence.com. Portuguese version: [`README.md`](README.md).

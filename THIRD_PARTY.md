@@ -1,6 +1,6 @@
 # Third-party materials
 
-The weights of pingo-ptbr-edge are CC BY 4.0 (`LICENSE`); the code is Apache-2.0 (the FARGAN-derived parts keep BSD-3-Clause).
+The weights of pingo-ptbr-edge are CC BY-NC 4.0; the code is PolyForm Noncommercial 1.0.0 (the FARGAN-derived parts keep BSD-3-Clause). See `LICENSE.md`. Apache-2.0 text: `LICENSES/Apache-2.0.txt`.
 
 ## FARGAN (Xiph/Opus)
 

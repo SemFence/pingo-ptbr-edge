@@ -7,5 +7,5 @@
   "bin": { "pingo-edge": "cli.mjs" },
   "scripts": { "check": "node check.mjs", "say": "node cli.mjs" },
   "engines": { "node": ">=18" },
-  "license": "Apache-2.0"
+  "license": "PolyForm-Noncommercial-1.0.0"
 }
