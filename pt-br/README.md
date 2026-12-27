@@ -43,6 +43,8 @@ computador, a cerca de 800× o tempo real.
 
 **English:** [README.en.md](README.en.md). **Modelo em inglês:** [pingo-en-edge](https://huggingface.co/semfence/pingo-en-edge).
 
+**Experimente:** [no navegador](https://huggingface.co/spaces/semfence/pingo-ptbr-demo), [num ESP32, instalando pela USB](https://semfence.github.io/pingo-edge-ttgo/) ou [no seu site, em WebAssembly](https://github.com/SemFence/pingo-ptbr-edge/tree/main/web).
+
 ## Ouça
 
 Feito pelo código em C deste repositório, direto do texto, sem edição. Primeiro a voz feminina, depois a masculina.
@@ -216,8 +218,7 @@ O script do leitor é uma versão organizada do original e só foi testado em um
 ## Versão 1
 
 A primeira versão (16 kHz, com exemplos em JavaScript, WebAssembly, PyTorch e MLX) continua disponível na
-[tag `v1`](https://huggingface.co/semfence/pingo-ptbr-edge/tree/v1), em CC BY 4.0. A página que
-[instala o firmware pela USB](https://semfence.github.io/pingo-edge-ttgo/) ainda usa essa versão.
+[tag `v1`](https://huggingface.co/semfence/pingo-ptbr-edge/tree/v1), em CC BY 4.0.
 
 ## Licença e créditos
 

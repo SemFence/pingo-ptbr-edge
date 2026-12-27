@@ -41,6 +41,8 @@ libraries. The same model speaks on a **classic ESP32** faster than real time an
 
 Portuguese version: [pingo-ptbr-edge](https://huggingface.co/semfence/pingo-ptbr-edge).
 
+**Try it:** [in the browser](https://huggingface.co/spaces/semfence/pingo-ptbr-demo?model=en), [on an ESP32, installed over USB](https://semfence.github.io/pingo-edge-ttgo/?lang=en) or [on your own site, in WebAssembly](https://github.com/SemFence/pingo-ptbr-edge/tree/main/web#in-english).
+
 ## Samples
 
 Made by the C engine in this repository, straight from the text, not edited.
