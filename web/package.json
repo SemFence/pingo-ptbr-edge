@@ -1,0 +1,12 @@
+{
+  "name": "@semfence/pingo-edge",
+  "version": "1.0.0",
+  "description": "Small text-to-speech for the web in English and Brazilian Portuguese, in WebAssembly",
+  "type": "module",
+  "exports": { ".": { "types": "./pingo.d.ts", "default": "./pingo.js" }, "./pt.wasm": "./pt.wasm", "./en.wasm": "./en.wasm" },
+  "types": "./pingo.d.ts",
+  "files": ["pingo.js", "pingo.d.ts", "pt.wasm", "en.wasm", "README.md", "LICENSE.md", "THIRD_PARTY.md"],
+  "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://github.com/SemFence/pingo-ptbr-edge/tree/main/web",
+  "private": true
+}

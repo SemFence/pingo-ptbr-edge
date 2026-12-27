@@ -1,8 +1,12 @@
+.DS_Store
 __pycache__/
-*.pyc
-c/pingo_c
-c/ac_test
-*.s16
+*.o
+*.so
+*.egg-info/
+/*/c/say
+/*/c/bench
+/*/dist/
+/*/build/
 build/
 sdkconfig
 sdkconfig.old
