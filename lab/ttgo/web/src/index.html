@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pingo-ptbr-edge no ESP32</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f2a43'/%3E%3Cg transform='translate(11.7 6) scale(0.03306)' fill='white'%3E%3Cpath d='M0 62.5 A62.5 62.5 0 0 1 125 62.5 L125 208 Q125 220 116.8 228.8 L50 300 L116.8 371.2 Q125 380 125 392 L125 472.5 A62.5 62.5 0 0 1 0 472.5 Z'/%3E%3Cpath d='M260 130 A60 60 0 0 0 140 130 L140 208 Q140 220 148.2 228.8 L215 300 L148.2 371.2 Q140 380 140 392 L140 545 A60 60 0 0 0 260 545 Z'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root { --paper: #f9fafb; --ink: #1a232e; --muted: #5a6675; --line: #d0d7de; --panel: #fff; --soft: #f0f4f8; --accent: #0f2a43; --accent-ink: #fff; --teal: #137a6c; --amber: #a86200; --sky: #1f66b8; --red: #b3261e;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace; --ui: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #0a1520; --ink: #e8ecf0; --muted: #9aa7b6; --line: #25364a; --panel: #0f1d2c; --soft: #14263a; --accent: #d9e2ec; --accent-ink: #0a1929; --teal: #5ed6c4; --amber: #ffbe54; --sky: #78b4ff; --red: #ff8a80; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--ui); -webkit-font-smoothing: antialiased; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 6px; }
+  header p { margin: 0; color: var(--muted); }
+  section { margin-top: 20px; background: var(--panel); border: 1px solid var(--line); padding: 18px; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+  .grow { flex: 1 1 240px; min-width: 0; }
+  .grow b { display: block; } .grow span { color: var(--muted); font-size: 14px; }
+  .dot { display: inline-block; width: 9px; height: 9px; background: var(--line); margin-right: 8px; } .on .dot { background: var(--teal); }
+  button { font: 600 15px var(--ui); color: var(--ink); background: var(--panel); border: 1px solid var(--line); padding: 10px 18px; cursor: pointer; }
+  button.main { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+  button:hover:not(:disabled) { border-color: var(--muted); } button:disabled { opacity: 0.45; cursor: default; }
+  :focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+  textarea { width: 100%; min-height: 104px; resize: vertical; border: 1px solid var(--line); background: var(--paper); color: inherit; font: 17px/1.5 var(--ui); padding: 10px 12px; }
+  label { font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; }
+  select { font: 15px var(--ui); color: var(--ink); background: var(--paper); border: 1px solid var(--line); padding: 8px 10px; }
+  input[type=range] { width: 120px; accent-color: var(--accent); } output { font: 13px var(--mono); color: var(--ink); min-width: 4ch; }
+  .pick { display: flex; flex-wrap: wrap; } .pick select { flex: 1 1 260px; min-width: 0; } .note { margin: 8px 0 16px; font-size: 14px; color: var(--muted); }
+  .controls { margin-top: 14px; } .controls .main { margin-left: auto; }
+  .bar { height: 6px; background: var(--soft); margin-top: 12px; } .bar i { display: block; height: 100%; width: 0; background: var(--amber); }
+  .stage { font-size: 21px; font-weight: 600; } .lights { display: flex; gap: 6px; margin-left: auto; }
+  .lights span { font: 600 11px var(--mono); letter-spacing: 0.06em; color: var(--muted); background: var(--soft); padding: 5px 9px; }
+  .lights .lit { color: var(--paper); } .lights .lit[data-l=rx] { background: var(--sky); } .lights .lit[data-l=gen] { background: var(--amber); } .lights .lit[data-l=tx] { background: var(--teal); }
+  #now { color: var(--muted); min-height: 1.55em; margin: 4px 0 0; overflow-wrap: anywhere; }
+  canvas { display: block; width: 100%; height: 72px; margin-top: 12px; background: var(--soft); }
+  audio { width: 100%; margin-top: 14px; }
+  dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 0; }
+  dt { font-size: 13px; color: var(--muted); } dd { margin: 0; font: 600 19px var(--mono); }
+  .error { color: var(--red); margin: 12px 0 0; } details { margin-top: 14px; font-size: 14px; color: var(--muted); } summary { cursor: pointer; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12.5px/1.6 var(--mono); color: var(--ink); max-height: 260px; overflow: auto; margin: 8px 0 0; }
+  footer { margin-top: 28px; font-size: 13px; color: var(--muted); } footer a { color: inherit; }
+  @media (max-width: 560px) { dl { grid-template-columns: repeat(2, 1fr); } .controls .main { margin-left: 0; width: 100%; } .lights { margin-left: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>pingo-ptbr-edge no ESP32</h1><p>O modelo <b>edge</b> é a edição do pingo-ptbr para microcontrolador. Escolha a sua placa, instale ou atualize o firmware pela USB e ouça a voz gerada dentro dela. Use o Chrome ou o Edge no computador.</p></header>
+
+  <section id="board">
+    <label class="pick">Sua placa <select id="model"><option value="">Detectar o chip sozinho</option></select></label>
+    <p class="note" id="model-note"></p>
+  <div class="row">
+    <div class="grow"><b><i class="dot"></i><span id="board-name" style="color:inherit;font-size:inherit">Placa desconectada</span></b><span id="board-info">Ligue a placa na USB e conecte.</span></div>
+    <button id="connect" class="main">Conectar</button><button id="install" hidden>Instalar firmware</button>
+  </div>
+  <div class="bar" id="install-bar" hidden><i></i></div><p class="error" id="board-error" role="alert" hidden></p></section>
+
+  <section>
+    <textarea id="text" spellcheck="false" aria-label="Texto para falar">Olá, eu sou a voz da SemFence. Estou falando de dentro de um ESP32.</textarea>
+    <div class="row controls">
+      <label>Voz <select id="voice"><option value="0">Feminina</option><option value="1">Masculina</option></select></label>
+      <label>Velocidade <input id="speed" type="range" min="0.7" max="1.4" step="0.05" value="1"><output id="speed-value">1,00</output></label>
+      <button id="speak" class="main" disabled>Gerar na placa</button>
+    </div>
+  </section>
+
+  <section id="live" hidden>
+    <div class="row"><span class="stage" id="stage" role="status">Pronto</span><div class="lights"><span data-l="rx">RECEBE</span><span data-l="gen">GERA</span><span data-l="tx">ENVIA</span></div></div>
+    <p id="now"></p><canvas id="wave" width="1360" height="144" aria-hidden="true"></canvas><div class="bar"><i id="progress"></i></div>
+    <p class="error" id="speak-error" role="alert" hidden></p>
+    <div id="result" hidden>
+      <audio id="audio" controls></audio>
+      <dl><div><dt>Áudio</dt><dd id="m-audio"></dd></div><div><dt>Tempo na placa</dt><dd id="m-time"></dd></div><div><dt>Tempo real</dt><dd id="m-speed"></dd></div><div><dt>Primeiro som em</dt><dd id="m-first"></dd></div></dl>
+      <div class="row" style="margin-top:14px"><a id="download" download="pingo-ptbr-edge.wav" style="color:inherit">Baixar WAV</a></div>
+    </div>
+    <details><summary>Mensagens da placa</summary><pre id="log"></pre></details>
+  </section>
+
+  <footer>Modelo <a href="https://huggingface.co/semfence/pingo-ptbr-edge">pingo-ptbr-edge</a>, da <a href="https://semfence.com">SemFence</a> (CC BY-NC 4.0). Livre para uso não comercial; uso comercial só com autorização da SemFence. O texto não sai do seu computador e da placa. ESP8266 e ESP32-C2 não têm RAM suficiente para o modelo. Testou em outra placa? <a href="https://github.com/SemFence/pingo-edge-ttgo/issues">Conte para a gente</a>.
+    Dicionário de pronúncia derivado do Montreal Forced Aligner (CC BY 4.0), vocoder FARGAN do Xiph/Opus (BSD-3-Clause), firmware com ESP-IDF (Apache-2.0). <a href="https://github.com/SemFence/pingo-edge-ttgo/blob/main/THIRD_PARTY.md">Licenças</a></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

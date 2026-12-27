@@ -1,0 +1,1 @@
+$env:PYTHONUTF8 = "1"; $env:HF_HUB_OFFLINE = "1"; Set-Location C:\Users\voce\jobs\pingo-en\treino; & C:\Users\voce\AI\envs\qwen3-tts\Scripts\python.exe -u avalia_en.py @args 2>&1 | Select-Object -Last 6

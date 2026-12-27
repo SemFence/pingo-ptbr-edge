@@ -1,0 +1,7 @@
+# PINGO_RAM=1: the code of the vocoder and of the reader stay in RAM, away from the flash cache
+[mapping:pingo_ram]
+archive: libmain.a
+entries:
+    hn (noflash_text)
+    acoustic (noflash_text)
+    pingo (noflash)

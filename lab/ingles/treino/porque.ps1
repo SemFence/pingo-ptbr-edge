@@ -1,0 +1,1 @@
+$env:PYTHONUTF8 = "1"; $env:PYTHONWARNINGS = "ignore"; Set-Location C:\Users\voce\jobs\pingo-en\treino; cmd /c "C:\Users\voce\AI\envs\qwen3-tts\Scripts\python.exe -u porque.py 2> porque.err"; if($LASTEXITCODE){ Get-Content porque.err -Tail 6 }

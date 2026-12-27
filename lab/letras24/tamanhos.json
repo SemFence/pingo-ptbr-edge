@@ -1,0 +1,7 @@
+{"titulo": "Pingo em 24 kHz: até onde dá para diminuir",
+ "nota": "Toque para ouvir a mesma frase em cada tamanho, de preferência com fone. Compare primeiro o maior com o menor. Repare se alguma palavra sai trocada, se a voz fica chiada e se o ritmo continua natural.",
+ "versoes": [["l64_36", "231 mil", "Letras 64, a mesma da página anterior. Erra cerca de 1% das palavras."],
+  ["l48_11", "127 mil", "Letras 48 com vocoder de 11 mil. Também erra cerca de 1%."],
+  ["l32m_11", "60 mil", "Letras 32 mini com vocoder de 11 mil. Erra cerca de 1,5%."],
+  ["l32m_06", "55 mil", "A mesma Letras 32 mini com o vocoder menor, de 6 mil."],
+  ["l24_06", "42 mil", "Letras 24 com vocoder de 6 mil, a menor de todas. Erra cerca de 2%."]]}

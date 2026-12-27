@@ -1,0 +1,9 @@
+11237 parâmetros | 5339 clipes | 6.24 h | gan 0 | previstas 0.0
+{"passo": 50, "rec": 1.1528, "val_real": 1.1553, "val_prev": 1.148, "its": 7.9, "min": 0.1}
+{"passo": 200, "rec": 1.0969, "val_real": 1.0878, "val_prev": 1.0818, "its": 9.7, "min": 0.3}
+{"passo": 1000, "rec": 1.0498, "val_real": 1.0507, "val_prev": 1.0462, "its": 10.7, "min": 1.6}
+{"passo": 2000, "rec": 1.0268, "val_real": 1.0434, "val_prev": 1.0396, "its": 10.8, "min": 3.1}
+{"passo": 3000, "rec": 1.023, "val_real": 1.028, "val_prev": 1.0245, "its": 10.9, "min": 4.6}
+{"passo": 4000, "rec": 1.0187, "val_real": 1.0219, "val_prev": 1.0183, "its": 8.9, "min": 7.5}
+{"passo": 5000, "rec": 1.0179, "val_real": 1.0202, "val_prev": 1.0164, "its": 9.2, "min": 9.0}
+FIM h24a 5000

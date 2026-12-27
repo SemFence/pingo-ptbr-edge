@@ -154,5 +154,5 @@ Os pesos float do xxs estão em `weights/vocoder-xxs.pth` (e `vocoder-xxs-int8si
 
 ## Licença e créditos
 
-Pesos: CC BY 4.0 (crédito: SemFence, Gustavo Toledo). Código: Apache-2.0; as partes derivadas do FARGAN mantêm a BSD-3-Clause do Xiph/Opus. Veja `NOTICE`, `THIRD_PARTY.md` e `LICENSES/`.
+Livre para uso não comercial; **uso comercial só com autorização por escrito da SemFence** ([semfence.com](https://semfence.com)). Pesos: CC BY-NC 4.0 (crédito: SemFence, Gustavo Toledo). Código: PolyForm Noncommercial 1.0.0; as partes derivadas do FARGAN mantêm a BSD-3-Clause do Xiph/Opus. Veja `LICENSE.md`, `NOTICE`, `THIRD_PARTY.md` e `LICENSES/`.
 Autor: Gustavo Toledo · **SemFence** · https://semfence.com. English version: [`README.en.md`](README.en.md).

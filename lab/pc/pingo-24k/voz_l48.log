@@ -1,0 +1,15 @@
+l48: 19019 clipes, 116177 parametros
+l48 leitura 5000 70 it/s {'minimax': 5.9, 'texto_novo': 4.17, 'palavras_novas': 33.05}
+l48 leitura 10000 73 it/s {'minimax': 4.25, 'texto_novo': 2.79, 'palavras_novas': 29.45}
+l48 leitura 15000 73 it/s {'minimax': 3.31, 'texto_novo': 1.84, 'palavras_novas': 29.8}
+l48 leitura 20000 73 it/s {'minimax': 2.6, 'texto_novo': 1.68, 'palavras_novas': 29.95}
+200 16.4 it/s pico 1627 MB, reservado 3426 MB
+600 17.7 it/s pico 1632 MB, reservado 3426 MB
+l48 passo 2000 feat 0.1861 dur 0.0746 total 0.1935 17 it/s {'minimax': 4.2, 'texto_novo': 2.92, 'palavras_novas': 29.9}
+l48 passo 4000 feat 0.1758 dur 0.0657 total 0.1824 16 it/s {'minimax': 3.87, 'texto_novo': 2.87, 'palavras_novas': 30.95}
+l48 passo 6000 feat 0.1721 dur 0.0631 total 0.1784 16 it/s {'minimax': 4.2, 'texto_novo': 2.76, 'palavras_novas': 30.25}
+l48 passo 8000 feat 0.1694 dur 0.0621 total 0.1756 15 it/s {'minimax': 4.3, 'texto_novo': 2.54, 'palavras_novas': 31.5}
+l48 passo 10000 feat 0.1671 dur 0.0609 total 0.1732 15 it/s {'minimax': 3.68, 'texto_novo': 2.41, 'palavras_novas': 31.05}
+l48 passo 12000 feat 0.1754 dur 0.0661 total 0.1820 15 it/s {'minimax': 5.52, 'texto_novo': 3.82, 'palavras_novas': 32.1}
+l48 passo 14000 feat 0.1749 dur 0.0723 total 0.1822 15 it/s {'minimax': 6.19, 'texto_novo': 4.11, 'palavras_novas': 32.9}
+FIM l48 116177 melhor 0.182

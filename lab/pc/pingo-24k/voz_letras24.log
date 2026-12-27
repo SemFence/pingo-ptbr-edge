@@ -1,0 +1,15 @@
+letras24: 19019 clipes, 194881 parametros
+letras24 leitura 5000 42 it/s {'minimax': 4.58, 'texto_novo': 3.5, 'palavras_novas': 31.7}
+letras24 leitura 10000 42 it/s {'minimax': 3.45, 'texto_novo': 2.49, 'palavras_novas': 30.6}
+letras24 leitura 15000 42 it/s {'minimax': 2.64, 'texto_novo': 1.53, 'palavras_novas': 29.9}
+letras24 leitura 20000 42 it/s {'minimax': 2.46, 'texto_novo': 1.42, 'palavras_novas': 29.55}
+200 11.9 it/s pico 1773 MB, reservado 2002 MB
+600 12.1 it/s pico 1777 MB, reservado 2154 MB
+letras24 passo 2000 feat 0.1768 dur 0.0687 total 0.1837 12 it/s {'minimax': 2.93, 'texto_novo': 2.29, 'palavras_novas': 29.9}
+letras24 passo 4000 feat 0.1670 dur 0.0631 total 0.1733 12 it/s {'minimax': 3.73, 'texto_novo': 2.15, 'palavras_novas': 30.4}
+letras24 passo 6000 feat 0.1632 dur 0.0613 total 0.1693 12 it/s {'minimax': 3.07, 'texto_novo': 2.08, 'palavras_novas': 30.5}
+letras24 passo 8000 feat 0.1606 dur 0.0604 total 0.1666 12 it/s {'minimax': 2.93, 'texto_novo': 2.01, 'palavras_novas': 29.15}
+letras24 passo 10000 feat 0.1587 dur 0.0588 total 0.1646 12 it/s {'minimax': 2.93, 'texto_novo': 1.82, 'palavras_novas': 29.8}
+letras24 passo 12000 feat 0.1650 dur 0.0634 total 0.1713 13 it/s {'minimax': 4.77, 'texto_novo': 2.84, 'palavras_novas': 30.9}
+letras24 passo 14000 feat 0.1645 dur 0.0627 total 0.1708 14 it/s {'minimax': 4.53, 'texto_novo': 2.8, 'palavras_novas': 31.05}
+FIM letras24 194881 melhor 0.1708

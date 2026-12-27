@@ -1,0 +1,6 @@
+# nome, tipo, subtipo, inicio, tamanho.  dic: dicionario no lugar do embutido; meu: palavras de quem usa (arquivos .dic)
+nvs,     data, nvs,     0x9000,   0x6000
+phy_init,data, phy,     0xf000,   0x1000
+factory, app,  factory, 0x10000,  0x1F0000
+dic,     data, 0x40,    0x200000, 0x80000
+meu,     data, 0x41,    0x280000, 0x10000

@@ -1,0 +1,24 @@
+e48L: 16018 clipes, 119873 parametros
+200 15.2 it/s pico 1984 MB, reservado 2368 MB
+600 19.3 it/s pico 1985 MB, reservado 2370 MB
+e48L passo 2000 feat 0.1980 dur 0.0914 total 0.2071 21 it/s 
+e48L passo 4000 feat 0.1870 dur 0.0848 total 0.1954 18 it/s 
+e48L passo 6000 feat 0.1827 dur 0.0840 total 0.1911 16 it/s 
+e48L passo 8000 feat 0.1794 dur 0.0858 total 0.1880 15 it/s 
+e48L passo 10000 feat 0.1775 dur 0.0819 total 0.1857 14 it/s 
+e48L passo 12000 feat 0.1769 dur 0.0840 total 0.1853 14 it/s 
+e48L passo 14000 feat 0.1753 dur 0.0820 total 0.1835 15 it/s 
+e48L passo 16000 feat 0.1751 dur 0.0833 total 0.1835 16 it/s 
+e48L passo 18000 feat 0.1738 dur 0.0814 total 0.1819 16 it/s 
+e48L passo 20000 feat 0.1736 dur 0.0843 total 0.1820 17 it/s 
+e48L passo 22000 feat 0.1736 dur 0.0809 total 0.1817 16 it/s 
+e48L passo 24000 feat 0.1733 dur 0.0835 total 0.1817 16 it/s 
+e48L passo 26000 feat 0.1725 dur 0.0818 total 0.1807 16 it/s 
+e48L passo 28000 feat 0.1723 dur 0.0840 total 0.1807 17 it/s 
+e48L passo 30000 feat 0.1723 dur 0.0832 total 0.1806 17 it/s 
+e48L passo 32000 feat 0.2021 dur 0.0978 total 0.2119 17 it/s 
+e48L passo 34000 feat 0.1825 dur 0.0844 total 0.1909 17 it/s 
+e48L passo 36000 feat 0.1827 dur 0.0859 total 0.1913 17 it/s 
+e48L passo 38000 feat 0.1820 dur 0.0871 total 0.1907 17 it/s 
+e48L passo 40000 feat 0.1827 dur 0.0857 total 0.1913 17 it/s 
+FIM e48L 119873 melhor 0.1907

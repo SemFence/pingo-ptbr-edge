@@ -1,0 +1,11 @@
+e96: 16018 clipes, 424193 parametros
+200 12.2 it/s pico 2638 MB, reservado 2944 MB
+600 12.4 it/s pico 2638 MB, reservado 3114 MB
+e96 passo 2000 feat 0.1816 dur 0.0860 total 0.1902 12 it/s 
+e96 passo 4000 feat 0.1741 dur 0.0811 total 0.1822 12 it/s 
+e96 passo 6000 feat 0.1719 dur 0.0808 total 0.1800 11 it/s 
+e96 passo 8000 feat 0.1712 dur 0.0833 total 0.1796 12 it/s 
+e96 passo 10000 feat 0.1719 dur 0.0820 total 0.1801 14 it/s 
+e96 passo 12000 feat 0.1752 dur 0.0861 total 0.1838 14 it/s 
+e96 passo 14000 feat 0.1757 dur 0.0873 total 0.1844 15 it/s 
+FIM e96 424193 melhor 0.1838

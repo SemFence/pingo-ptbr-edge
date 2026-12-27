@@ -1,0 +1,8 @@
+atual passo 2000 perda 0.0956 52s {'minimax': 6.89, 'texto_novo': 5.63, 'palavras_novas': 34.94}
+atual passo 4000 perda 0.0283 105s {'minimax': 5.68, 'texto_novo': 3.67, 'palavras_novas': 32.38}
+atual passo 6000 perda 0.0158 157s {'minimax': 5.13, 'texto_novo': 3.22, 'palavras_novas': 32.58}
+atual passo 8000 perda 0.0158 210s {'minimax': 4.73, 'texto_novo': 2.72, 'palavras_novas': 33.28}
+atual passo 10000 perda 0.0078 258s {'minimax': 3.87, 'texto_novo': 2.33, 'palavras_novas': 32.33}
+atual passo 12000 perda 0.0029 305s {'minimax': 3.02, 'texto_novo': 2.04, 'palavras_novas': 31.58}
+atual passo 14000 perda 0.0013 352s {'minimax': 3.47, 'texto_novo': 1.9, 'palavras_novas': 32.18}
+atual passo 16000 perda 0.0004 402s {'minimax': 2.92, 'texto_novo': 1.66, 'palavras_novas': 32.08}

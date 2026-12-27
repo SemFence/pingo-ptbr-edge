@@ -1,0 +1,1 @@
+foreach ($s in 'prep','fila') { $r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\voce\jobs\pingo-hn\$s.ps1"; CurrentDirectory = "C:\Users\voce\jobs\pingo-hn" }; "$s pid $($r.ProcessId) codigo $($r.ReturnValue)" }
